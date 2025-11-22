@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="card.css">
+    <title> Catálogo</title>
+</head>
+<body>
+<title>Cards com galeria de ângulos</title>
+
+
+  <section id="catalogo" class="container">
+    <h1>Catálogo</h1>
+    <p class="lead">Clique em <strong>Saber mais</strong> para ver mais ângulos do produto.</p>
+
+    <div class="grid" id="cards">
+      <!-- Os cards são estáticos, o “Saber mais” injeta a galeria dinamicamente -->
+      <article class="card">
+        <img class="card__media" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1200&auto=format&fit=crop" alt="Tênis modelo Orion visto de frente" loading="lazy">
+        <div class="card__body">
+          <h3 class="card__title">Tênis Orion</h3>
+          <p class="card__meta">ID: <span class="badge">orion</span></p>
+          <button class="btn saber-mais" data-id="orion" aria-controls="detalhes" aria-expanded="false">
+            Saber mais
+            <span aria-hidden>▸</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__media" src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2?q=80&w=1200&auto=format&fit=crop" alt="Câmera Luma vista de frente" loading="lazy">
+        <div class="card__body">
+          <h3 class="card__title">Câmera Luma</h3>
+          <p class="card__meta">ID: <span class="badge">luma</span></p>
+          <button class="btn saber-mais" data-id="luma" aria-controls="detalhes" aria-expanded="false">
+            Saber mais
+            <span aria-hidden>▸</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__media" src="/relogio.png" alt="Relógio Axis visto de frente" loading="lazy">
+        <div class="card__body">
+          <h3 class="card__title">Relógio Axis</h3>
+          <p class="card__meta">ID: <span class="badge">axis</span></p>
+          <button class="btn saber-mais" data-id="axis" aria-controls="detalhes" aria-expanded="false">
+            Saber mais
+            <span aria-hidden>▸</span>
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <!-- Section de detalhes/galeria -->
+    <section id="detalhes" aria-live="polite" aria-label="Galeria de imagens">
+      <div class="detalhes__head">
+        <h2 class="detalhes__title">Detalhes</h2>
+        <button class="detalhes__close" type="button" aria-label="Fechar galeria">Fechar ✕</button>
+      </div>
+
+      <div class="detalhes__wrap">
+        <figure class="hero">
+          <img id="hero-img" src="" alt="">
+        </figure>
+
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+    </section>
+  </section>
+
+<script src="card.js"></script>
+</body>
+</html>
+
+</body>
+</html>
